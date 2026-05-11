@@ -3,7 +3,7 @@ public class Q4_Longest_common_subsequence {
 
         public static void main(String[] args) {
 
-            String name = "HARSHWARDHAN";
+            String name = "SHIVAMKUMAR";
             String target = "ETAOINSHR";
 
             char[] X = name.toCharArray();
